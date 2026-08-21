@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>prioritized_qp_osqp</name>
+  <version>0.0.0</version>
+  <description>OSQP-Eigen backend for prioritized quadratic programming.</description>
+
+  <maintainer email="t-hiraoka@jsk.imi.i.u-tokyo.ac.jp">Takuma-Hiraoka</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>prioritized_qp_base</depend>
+  <depend>osqp_eigen</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
